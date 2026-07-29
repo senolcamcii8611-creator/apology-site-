@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bir Mesaj</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="loading">
+
+<div class="glass">
+
+<h1>Kulaklığın varsa takmanı öneririm.</h1>
+
+<p>
+Bu mesaj yaklaşık 2 dakika sürecek.
+</p>
+
+<button id="start">
+Başla
+</button>
+
+</div>
+
+</div>
+
+<div id="app" class="hidden">
+
+<div class="progress">
+
+<div id="bar"></div>
+
+</div>
+
+<div class="card">
+
+<h1 id="title"></h1>
+
+<p id="message"></p>
+
+<button id="next">
+Devam Et →
+</button>
+
+</div>
+
+</div>
+
+<audio id="music" loop>
+<source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
